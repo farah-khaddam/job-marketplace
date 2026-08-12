@@ -33,7 +33,7 @@ class EmbeddingService:
         return self.encode_batch([text])[0]
 
     def cosine_similarity(self, left: np.ndarray, right: np.ndarray) -> float:
-        # الفيكتورز أصلاً normalized (طولها 1)، فالـ dot product = cosine similarity مباشرة
+        # الفيكتورز أصلاً normalized (طولها 1)، فالـ dot product = cosine similarity 
         left = np.asarray(left)
         right = np.asarray(right)
         left_norm = np.linalg.norm(left)
